@@ -1,4 +1,4 @@
-# $${\color{orange}Welcome \space to \space \color{lightgreen}dpy-missing-features}$$
+$${\color{orange}Welcome \space to \space \color{lightgreen}dpy-missing-features}$$
 
 In this repository you will be able to access lists of all the features that are not yet implemented in [discord.py](https://github.com/Rapptz/discord.py), but are supported by the [Discord API](https://discord.dev/)
 
